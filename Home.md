@@ -1,4 +1,4 @@
-<h1 align="center">🐙Pruebas con Kraken 🐙 --> 🐒</h1>
+<h1 align="center">🐙Pruebas con Kraken 🐙 🚀 🐒</h1>
 
 ## Análisis
 En el desarrollo con la herramientas se evidencio lo siguiente:
